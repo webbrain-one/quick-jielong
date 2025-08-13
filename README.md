@@ -1,7 +1,7 @@
 # 快接龙小程序
 > QUICK-JIELONG
 
-简单有效的接龙形式信息收集工具，扫描体验😄
+简单有效的接龙形式信息收集工具，扫描下方二维码立即体验😄。开源地址：[GitCode（中国大陆）](https://gitcode.com/ssrc0604hx/quick-jielong)、[GitHub](https://github.com/0604hx/quick-jielong)
 
 ![小程序二维码](docs/imgs/qrcode.webp)
 
@@ -9,6 +9,7 @@
 
 * [快接龙 | 一款简单高效微信小程序的设计与实现](https://blog.csdn.net/ssrc0604hx/article/details/145732357)
 * [快接龙 | 个人开发者上架微信小程序要多少钱？](https://blog.csdn.net/ssrc0604hx/article/details/145733531)
+* [快接龙 | 要如何对用户的接龙频次进行系统硬控](https://blog.csdn.net/ssrc0604hx/article/details/149934037)
 
 **📷 运行预览**
 
